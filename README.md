@@ -1,3 +1,5 @@
+> **Deprecated.** This library moved to [nomercy-player-kmp](https://github.com/NoMercy-Entertainment/nomercy-player-kmp), one repository for core, video and music. New versions (0.2.35 and later) are released there under the same Maven coordinates. This repository stays read-only so older versions keep resolving.
+
 # nomercy-video-player-kmp
 
 The video half of the NoMercy player trio, for Kotlin Multiplatform.
